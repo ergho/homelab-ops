@@ -44,7 +44,7 @@ spec:
           app:
             image:
               repository: nitnelave/lldap
-              tag: v0.6.3
+              tag: v0.6.4
             env:
               TZ: Europe/Stockholm
               LLDAP_HTTP_PORT: &port 80
