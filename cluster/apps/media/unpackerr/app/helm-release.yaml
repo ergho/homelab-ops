@@ -33,7 +33,7 @@ spec:
           app:
             image:
               repository: ghcr.io/unpackerr/unpackerr
-              tag: v1.0.1@sha256:22b4693fbeaae4bd927905d63b59b8f67b4a1446682d965ac876c61a48976658
+              tag: v1.1.1@sha256:37cb1b91844cc3a4d07972855e203a772cff7a82d840d9ac2584e841f09f6713
             env:
               TZ: "${CLUSTER_TZ}"
               UN_WEBSERVER_METRICS: true
